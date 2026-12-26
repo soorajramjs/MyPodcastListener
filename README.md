@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-in%20personal%20testing-1d5c4d?style=flat-square" alt="Status: in personal testing">
+  <img src="https://img.shields.io/badge/built%20for-just%20me-1d5c4d?style=flat-square" alt="Built for just me">
   <img src="https://img.shields.io/badge/source-YouTube%20playlist-16211d?style=flat-square&logo=youtube&logoColor=white" alt="Source: a YouTube playlist">
   <img src="https://img.shields.io/badge/languages-English%20%2B%20Hindi-16211d?style=flat-square" alt="English and Hindi">
   <img src="https://img.shields.io/badge/this%20repo-the%20idea%2C%20not%20the%20code-1d5c4d?style=flat-square" alt="This repo holds the idea, not the code">
 </p>
 
 <p align="center">
-  <b>A podcast note-taker that learns what I find worth writing down.</b><br>
+  <b>I built this for myself: a podcast note-taker that learns what I find worth writing down.</b><br>
   I save a video. It writes the notes I would have written, emails me the best of the week, and feeds my second brain.
 </p>
 
@@ -29,7 +29,13 @@
 > I'd rather teach people than feed bots that copy everything and learn nothing from it.<br>
 > So this came through my gateway ([know more about it here](https://github.com/soorajramjs/myopensource)): the idea is open to everyone, the code goes person to person.
 
-## First, I haven't stopped watching podcasts
+## I made this for myself
+
+This is a personal tool, with one user: me. It is not an app to sign up for, and it was never meant to work for everyone.
+
+I built it to solve my own problem, get more out of my time, and keep improving my second brain. It learned from my notes, it writes in my format, and it is judged by what I find useful.
+
+## I haven't stopped watching podcasts
 
 I still watch the ones I care about. Now I can **focus on those few**, without bothering to make notes as much. For the rest of my list, I read the notes and don't lose what was good in it.
 
@@ -86,13 +92,13 @@ It is only useful if I trust what is inside. So a note from this tool waits outs
 
 That is the real goal. The email is for this week, and the second brain is for the day I need that one number or example again.
 
-## What you get
+## What it does for me
 
 | | |
 |---|---|
 | **Notes that sound like mine** | Short, plain points in my own format. No headings, no "key takeaways" |
 | **One email a week** | The best points across all the week's podcasts, not one long summary for each |
-| **Teach it by replying** | No app and no settings page. An email reply is enough |
+| **I teach it by replying** | No app and no settings page. An email reply is enough |
 | **No repeats** | A video is done once, even if it stays in the playlist |
 | **It knows what I've noted before** | Points already in my older notes are left out |
 | **English and Hindi** | Hindi podcasts come back as English notes. This is the newest part, and the least tested |
@@ -111,16 +117,14 @@ It was a small test on three podcasts, and an AI did the scoring, not me.
 
 - **It reads, it doesn't watch.** Anything shown only on screen, like a chart, is missed.
 - **Captions make mistakes.** Names can be misspelt, and numbers are as spoken, not fact-checked.
-- **It is tuned to one person.** My notes would be wrong for you. Yours would need your own examples.
-- **It is early.** I built it for myself and I'm still testing it.
+- **It is tuned to one person.** It knows my taste and nobody else's, so its notes would look wrong to most people. That is the point.
+- **It is early.** I'm still testing it on my own list.
 
 ## What's next
 
 - One place to search everything my podcasts have said on a topic, before a meeting or while writing
-- Maybe a small website for it
+- Maybe a small website, so I can search it from anywhere
 
 ## About this repo
 
-This is the idea and how it works. The code, the rules it learned and my notes stay private.
-
-If you take notes like this too, I'd love to hear how you do it.
+I'm sharing the idea and how it works, because the problem may be a familiar one. The code, the rules it learned and my notes stay private.
